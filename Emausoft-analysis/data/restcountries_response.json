@@ -1,0 +1,242 @@
+[
+  {
+    "name": {
+      "common": "United States"
+    },
+    "cca2": "US",
+    "region": "Americas",
+    "subregion": "Northern America",
+    "continents": [
+      "North America"
+    ],
+    "latlng": [
+      38.0,
+      -97.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "France"
+    },
+    "cca2": "FR",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      46.0,
+      2.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Spain"
+    },
+    "cca2": "ES",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      40.0,
+      -4.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Australia"
+    },
+    "cca2": "AU",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "continents": [
+      "Oceania"
+    ],
+    "latlng": [
+      -27.0,
+      133.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "United Kingdom"
+    },
+    "cca2": "GB",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      54.0,
+      -2.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Italy"
+    },
+    "cca2": "IT",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      42.0,
+      12.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Finland"
+    },
+    "cca2": "FI",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      64.0,
+      26.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Norway"
+    },
+    "cca2": "NO",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      62.0,
+      10.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Denmark"
+    },
+    "cca2": "DK",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      56.0,
+      10.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Germany"
+    },
+    "cca2": "DE",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      51.0,
+      9.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Sweden"
+    },
+    "cca2": "SE",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      62.0,
+      15.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Belgium"
+    },
+    "cca2": "BE",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      50.8333,
+      4.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Switzerland"
+    },
+    "cca2": "CH",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "continents": [
+      "Europe"
+    ],
+    "latlng": [
+      47.0,
+      8.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Japan"
+    },
+    "cca2": "JP",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "continents": [
+      "Asia"
+    ],
+    "latlng": [
+      36.0,
+      138.0
+    ],
+    "flags": {}
+  },
+  {
+    "name": {
+      "common": "Singapore"
+    },
+    "cca2": "SG",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "continents": [
+      "Asia"
+    ],
+    "latlng": [
+      1.3667,
+      103.8
+    ],
+    "flags": {}
+  }
+]

@@ -1,0 +1,51 @@
+---
+x-airflow-common:
+  &airflow-common
+  image: ${AIRFLOW_IMAGE_NAME:-apache/airflow:3.2.0}
+  env_file:
+    - ${ENV_FILE_PATH:-.env}
+  environment:
+    &airflow-common-env
+    AIRFLOW__CORE__EXECUTOR: CeleryExecutor
+    AIRFLOW__CORE__AUTH_MANAGER: airflow.providers.fab.auth_manager.fab_auth_manager.FabAuthManager
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: ${AIRFLOW__DATABASE__SQL_ALCHEMY_CONN:?AIRFLOW__DATABASE__SQL_ALCHEMY_CONN is required}
+    AIRFLOW__CELERY__RESULT_BACKEND: ${AIRFLOW__CELERY__RESULT_BACKEND:?AIRFLOW__CELERY__RESULT_BACKEND is required}
+    AIRFLOW__CELERY__BROKER_URL: ${AIRFLOW__CELERY__BROKER_URL:?AIRFLOW__CELERY__BROKER_URL is required}
+    AIRFLOW__CORE__FERNET_KEY: ${FERNET_KEY:?FERNET_KEY is required}
+    AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: 'true'
+    AIRFLOW__CORE__LOAD_EXAMPLES: ${AIRFLOW__CORE__LOAD_EXAMPLES:-false}
+    AIRFLOW__CORE__EXECUTION_API_SERVER_URL: ${AIRFLOW__CORE__EXECUTION_API_SERVER_URL:?AIRFLOW__CORE__EXECUTION_API_SERVER_URL is required}
+    AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW__API_AUTH__JWT_SECRET:?AIRFLOW__API_AUTH__JWT_SECRET is required}
+    AIRFLOW__API_AUTH__JWT_ISSUER: ${AIRFLOW__API_AUTH__JWT_ISSUER:-airflow}
+    AIRFLOW__SCHEDULER__ENABLE_HEALTH_CHECK: 'true'
+    _PIP_ADDITIONAL_REQUIREMENTS: ${_PIP_ADDITIONAL_REQUIREMENTS:-}
+    AIRFLOW_CONFIG: '/opt/airflow/config/airflow.cfg'
+  volumes:
+    - ${AIRFLOW_PROJ_DIR:-.}/dags:/opt/airflow/dags
+    - ${AIRFLOW_PROJ_DIR:-.}/logs:/opt/airflow/logs
+    - ${AIRFLOW_PROJ_DIR:-.}/config:/opt/airflow/config
+    - ${AIRFLOW_PROJ_DIR:-.}/plugins:/opt/airflow/plugins
+  user: "${AIRFLOW_UID:-50000}:0"
+  networks:
+    - airflow-net
+services:
+  airflow-worker:
+    <<: *airflow-common
+    command: celery worker
+    mem_limit: ${AIRFLOW_WORKER_MEM_LIMIT:-1g}
+    cpus: ${AIRFLOW_WORKER_CPUS:-1.0}
+    ports:
+      - "${AIRFLOW_WORKER_LOG_SERVER_PORT:-8793}:8793"
+    environment:
+      <<: *airflow-common-env
+      DUMB_INIT_SETSID: "0"
+      AIRFLOW__CORE__HOSTNAME_CALLABLE: ${AIRFLOW__CORE__HOSTNAME_CALLABLE:-airflow.utils.net.get_host_ip_address}
+      AIRFLOW__LOGGING__WORKER_LOG_SERVER_PORT: ${AIRFLOW_WORKER_LOG_SERVER_PORT:-8793}
+      AIRFLOW__CELERY__WORKER_CONCURRENCY: ${AIRFLOW__CELERY__WORKER_CONCURRENCY:-2}
+      AIRFLOW__CELERY__WORKER_PREFETCH_MULTIPLIER: ${AIRFLOW__CELERY__WORKER_PREFETCH_MULTIPLIER:-1}
+      AIRFLOW__CELERY__WORKER_MAX_TASKS_PER_CHILD: ${AIRFLOW__CELERY__WORKER_MAX_TASKS_PER_CHILD:-20}
+    depends_on: []
+    restart: always
+networks:
+  airflow-net:
+    driver: bridge

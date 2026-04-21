@@ -1,0 +1,35 @@
+producto_id,producto_nombre,descripcion,categoria
+1,S10_1678,S10_1678 - Classic Cars,Classic Cars
+2,S10_1949,S10_1949 - Classic Cars,Classic Cars
+3,S10_2016,S10_2016 - Classic Cars,Classic Cars
+4,S10_4757,S10_4757 - Classic Cars,Classic Cars
+5,S10_4962,S10_4962 - Classic Cars,Classic Cars
+6,S12_1099,S12_1099 - Motorcycles,Motorcycles
+7,S12_1108,S12_1108 - Motorcycles,Motorcycles
+8,S12_2823,S12_2823 - Motorcycles,Motorcycles
+9,S12_3148,S12_3148 - Motorcycles,Motorcycles
+10,S12_3380,S12_3380 - Motorcycles,Motorcycles
+11,S18_1097,S18_1097 - Planes,Planes
+12,S18_1129,S18_1129 - Planes,Planes
+13,S18_1342,S18_1342 - Planes,Planes
+14,S18_1367,S18_1367 - Planes,Planes
+15,S18_1589,S18_1589 - Planes,Planes
+16,S18_1749,S18_1749 - Planes,Planes
+17,S18_1889,S18_1889 - Planes,Planes
+18,S18_1984,S18_1984 - Planes,Planes
+19,S18_2238,S18_2238 - Planes,Planes
+20,S18_2319,S18_2319 - Planes,Planes
+21,S24_1046,S24_1046 - Ships,Ships
+22,S24_1444,S24_1444 - Ships,Ships
+23,S24_1578,S24_1578 - Ships,Ships
+24,S24_2360,S24_2360 - Ships,Ships
+25,S24_3151,S24_3151 - Ships,Ships
+26,S32_1268,S32_1268 - Trains,Trains
+27,S32_2206,S32_2206 - Trains,Trains
+28,S32_3207,S32_3207 - Trains,Trains
+29,S50_1341,S50_1341 - Trucks and Buses,Trucks and Buses
+30,S50_1392,S50_1392 - Trucks and Buses,Trucks and Buses
+31,S700_1138,S700_1138 - Vintage Cars,Vintage Cars
+32,S700_2047,S700_2047 - Vintage Cars,Vintage Cars
+33,S700_3167,S700_3167 - Vintage Cars,Vintage Cars
+34,S700_4002,S700_4002 - Vintage Cars,Vintage Cars

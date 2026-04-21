@@ -1,0 +1,101 @@
+cliente_id,ventas_total,transacciones,ticket_promedio,nombre,ciudad,pais,segmento
+86,471411.57,127,3711.9,Violet Sanders,Sydney,Australia,Alto
+9,365122.61,101,3615.08,Oliver Taylor,Melbourne,Australia,Alto
+68,329081.85,81,4062.74,Lillian Ramos,New York,United States,Alto
+97,317244.54,87,3646.49,Nicholas Sullivan,Marseille,France,Alto
+85,300811.73,80,3760.15,Hunter Castillo,New York,United States,Alto
+83,291302.87,76,3832.93,Jonathan Price,Valencia,Spain,Alto
+67,287415.39,73,3937.2,Ryan Howard,New York,United States,Alto
+48,286078.59,73,3918.88,Grace Parker,New York,United States,Alto
+79,284821.5,70,4068.88,Charles Gray,San Francisco,United States,Alto
+26,283728.51,74,3834.17,Elizabeth King,Seattle,United States,Alto
+90,278413.81,73,3813.89,Savannah Ross,Paris,France,Alto
+11,264897.48,68,3895.55,Benjamin Jackson,Bridgewater,United States,Alto
+70,258080.47,66,3910.31,Addison Cox,New York,United States,Alto
+46,253810.78,75,3384.14,Luna Turner,Seattle,United States,Alto
+54,252673.37,70,3609.62,Layla Morris,Lyon,France,Alto
+53,249174.98,70,3559.64,Anthony Stewart,New York,United States,Alto
+38,233753.32,65,3596.2,Aria Rivera,San Francisco,United States,Alto
+19,229500.23,58,3956.9,Logan Clark,Madrid,Spain,Alto
+17,226690.22,69,3285.37,Mason Harris,Madrid,Spain,Alto
+91,221931.65,70,3170.45,Julian Foster,Madrid,Spain,Alto
+27,221218.01,59,3749.46,Aiden Wright,Nice,France,Alto
+57,188398.02,61,3088.49,Andrew Cook,Marseille,France,Alto
+94,182864.11,52,3516.62,Brooklyn Jenkins,Malmo,Sweden,Alto
+50,182090.94,51,3570.41,Chloe Edwards,Gothenburg,Sweden,Alto
+66,122085.07,34,3590.74,Hannah Kelly,Birmingham,United Kingdom,Alto
+100,116582.61,30,3886.09,Skylar Butler,Manchester,United Kingdom,Alto
+96,101508.2,25,4060.33,Bella Russell,Odense,Denmark,Alto
+7,99699.88,25,3988.0,James Anderson,Aarhus,Denmark,Alto
+6,98535.1,26,3789.81,Ava Wilson,Leeds,United Kingdom,Alto
+62,97067.66,24,4044.49,Lily Cooper,Frankfurt,Germany,Alto
+28,94594.74,25,3783.79,Mila Scott,Odense,Denmark,Alto
+39,94095.54,27,3485.02,Jayden Campbell,London,United Kingdom,Alto
+5,94069.18,24,3919.55,William Gonzalez,Manchester,United Kingdom,Alto
+29,86852.1,24,3618.84,Henry Torres,Birmingham,United Kingdom,Alto
+76,81831.14,23,3557.88,Stella Wood,Leeds,United Kingdom,Medio
+24,78334.36,19,4122.86,Emily Young,Tokyo,Japan,Medio
+21,75035.48,18,4168.64,Alexander Lewis,Trondheim,Norway,Medio
+65,72008.02,15,4800.53,Caleb Reed,Helsinki,Finland,Medio
+32,71192.44,22,3236.02,Avery Flores,Ghent,Belgium,Medio
+61,69802.34,18,3877.91,Nolan Morgan,Bergen,Norway,Medio
+10,67573.03,16,4223.31,Sophia Moore,Florence,Italy,Medio
+4,65597.72,19,3452.51,Olivia Lopez,Trondheim,Norway,Medio
+95,64952.75,15,4330.18,Dominic Perry,Milan,Italy,Medio
+73,64607.57,20,3230.38,Hudson Watson,Leeds,United Kingdom,Medio
+72,64424.28,15,4294.95,Aubrey Richardson,Birmingham,United Kingdom,Medio
+12,63766.58,16,3985.41,Mia Martin,Rome,Italy,Medio
+99,61088.84,15,4072.59,Juan Coleman,Frankfurt,Germany,Medio
+58,58831.62,14,4202.26,Zoey Rogers,Tokyo,Japan,Medio
+44,58666.67,13,4512.82,Madison Phillips,Helsinki,Finland,Medio
+84,57181.46,16,3573.84,Hazel Alvarez,Oslo,Norway,Medio
+49,56394.52,17,3317.32,Samuel Cruz,Antwerp,Belgium,Medio
+71,56070.52,19,2951.08,Cameron Ward,Leeds,United Kingdom,Medio
+89,55598.57,11,5054.42,Colton Long,Brussels,Belgium,Medio
+16,55347.49,15,3689.83,Amelia White,Frankfurt,Germany,Medio
+87,55261.93,14,3947.28,Wyatt Patel,Antwerp,Belgium,Medio
+37,54878.21,17,3228.13,Matthew Hall,Manchester,United Kingdom,Medio
+30,53516.29,12,4459.69,Ella Nguyen,Turin,Italy,Medio
+36,53516.06,16,3344.75,Camila Baker,Oslo,Norway,Medio
+81,52862.43,12,4405.2,Brayden Ruiz,Osaka,Japan,Medio
+82,52749.19,11,4795.38,Leah Hughes,Helsinki,Finland,Medio
+63,52485.5,13,4037.35,Nathan Peterson,Osaka,Japan,Medio
+88,51843.23,18,2880.18,Aurora Myers,Munich,Germany,Medio
+23,50030.57,14,3573.61,Ethan Walker,Frankfurt,Germany,Medio
+22,49910.33,14,3565.02,Abigail Robinson,Kyoto,Japan,Medio
+33,49858.08,14,3561.29,Sebastian Green,Ghent,Belgium,Medio
+78,48215.4,12,4017.95,Natalie Bennett,Turin,Italy,Medio
+14,47603.14,11,4327.56,Charlotte Perez,Rome,Italy,Medio
+35,45625.44,12,3802.12,Carter Nelson,Kyoto,Japan,Bajo
+15,45341.82,11,4121.98,Lucas Thompson,Helsinki,Finland,Bajo
+64,45281.49,8,5660.19,Eleanor Bailey,Zurich,Switzerland,Bajo
+93,42725.46,11,3884.13,Aaron Powell,Rome,Italy,Bajo
+52,42682.91,14,3048.78,Penelope Reyes,Berlin,Germany,Bajo
+56,42414.65,12,3534.55,Riley Murphy,Kyoto,Japan,Bajo
+80,41461.04,14,2961.5,Zoe Mendoza,Singapore,Singapore,Bajo
+31,41447.86,11,3767.99,Jackson Hill,Turin,Italy,Bajo
+77,41434.68,11,3766.79,Landon James,Rome,Italy,Bajo
+2,40742.23,10,4074.22,Liam Martinez,Espoo,Finland,Bajo
+75,40106.73,11,3646.07,Eli Chavez,Geneva,Switzerland,Bajo
+51,39664.37,10,3966.44,Christopher Collins,Zurich,Switzerland,Bajo
+43,39322.06,10,3932.21,Michael Gomez,Singapore,Singapore,Bajo
+25,38190.21,13,2937.71,Daniel Allen,Florence,Italy,Bajo
+42,37354.78,9,4150.53,Victoria Roberts,Singapore,Singapore,Bajo
+92,36715.67,10,3671.57,Audrey Jimenez,Zurich,Switzerland,Bajo
+60,36512.68,10,3651.27,Nora Ortiz,Tampere,Finland,Bajo
+45,34687.87,6,5781.31,Owen Evans,Zurich,Switzerland,Bajo
+59,33136.89,9,3681.88,Lincoln Gutierrez,Milan,Italy,Bajo
+98,31591.5,9,3510.17,Claire Bell,Munich,Germany,Bajo
+13,31080.27,7,4440.04,Elijah Lee,Frankfurt,Germany,Bajo
+20,27827.89,9,3091.99,Evelyn Ramirez,Munich,Germany,Bajo
+74,27427.29,7,3918.18,Ellie Brooks,Tampere,Finland,Bajo
+18,26952.01,6,4492.0,Harper Sanchez,Osaka,Japan,Bajo
+47,26603.9,8,3325.49,Gabriel Diaz,Geneva,Switzerland,Bajo
+3,25932.31,9,2881.37,Noah Rodriguez,Osaka,Japan,Bajo
+41,23371.45,11,2124.68,Dylan Carter,Singapore,Singapore,Bajo
+34,23053.01,6,3842.17,Sofia Adams,Geneva,Switzerland,Bajo
+8,22021.09,8,2752.64,Isabella Thomas,Singapore,Singapore,Bajo
+40,16132.55,5,3226.51,Scarlett Mitchell,Singapore,Singapore,Bajo
+1,15166.54,5,3033.31,Emma Garcia,Geneva,Switzerland,Bajo
+69,13292.36,3,4430.79,Adrian Kim,Singapore,Singapore,Bajo
+55,3537.99,1,3537.99,Isaiah Morales,Singapore,Singapore,Bajo
